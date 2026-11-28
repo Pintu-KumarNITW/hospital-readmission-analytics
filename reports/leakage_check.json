@@ -1,0 +1,78 @@
+{
+  "random_row_split": [
+    {
+      "seed": 0,
+      "roc_auc": 0.667505752292195,
+      "pr_auc": 0.2263239106747169,
+      "patients_in_both_train_and_test": 6845
+    },
+    {
+      "seed": 1,
+      "roc_auc": 0.6712212433705638,
+      "pr_auc": 0.22642076046581064,
+      "patients_in_both_train_and_test": 6774
+    },
+    {
+      "seed": 2,
+      "roc_auc": 0.6754307185178556,
+      "pr_auc": 0.23346409900339804,
+      "patients_in_both_train_and_test": 6759
+    },
+    {
+      "seed": 3,
+      "roc_auc": 0.6661940584972111,
+      "pr_auc": 0.22298026581278924,
+      "patients_in_both_train_and_test": 6750
+    },
+    {
+      "seed": 4,
+      "roc_auc": 0.6690051231379814,
+      "pr_auc": 0.2129766714723434,
+      "patients_in_both_train_and_test": 6813
+    }
+  ],
+  "patient_split": [
+    {
+      "seed": 0,
+      "roc_auc": 0.6731038498267335,
+      "pr_auc": 0.2263973341258544,
+      "patients_in_both_train_and_test": 0
+    },
+    {
+      "seed": 1,
+      "roc_auc": 0.6719862185504671,
+      "pr_auc": 0.22453462190469606,
+      "patients_in_both_train_and_test": 0
+    },
+    {
+      "seed": 2,
+      "roc_auc": 0.667374910757992,
+      "pr_auc": 0.22513825113878252,
+      "patients_in_both_train_and_test": 0
+    },
+    {
+      "seed": 3,
+      "roc_auc": 0.6759811271939553,
+      "pr_auc": 0.23838932906939073,
+      "patients_in_both_train_and_test": 0
+    },
+    {
+      "seed": 4,
+      "roc_auc": 0.6772679279476334,
+      "pr_auc": 0.23227982541266318,
+      "patients_in_both_train_and_test": 0
+    }
+  ],
+  "summary": {
+    "random_row_split": {
+      "roc_auc_mean": 0.6698713791631613,
+      "pr_auc_mean": 0.22443314148581162,
+      "shared_patients_mean": 6788.2
+    },
+    "patient_split": {
+      "roc_auc_mean": 0.6731428068553563,
+      "pr_auc_mean": 0.22934787233027737,
+      "shared_patients_mean": 0.0
+    }
+  }
+}

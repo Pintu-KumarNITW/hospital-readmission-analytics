@@ -1,0 +1,113 @@
+{
+  "data": {
+    "rows_total": 101766,
+    "rows_excluded_death_hospice": 2423,
+    "rows_modelled": 99343,
+    "patients_modelled": 69990,
+    "positive_rate_modelled": 0.11388824577474005,
+    "train_rows": 79541,
+    "test_rows": 19802,
+    "train_patients": 55992,
+    "test_patients": 13998,
+    "patient_overlap_train_test": 0
+  },
+  "model": "HistGradientBoosting",
+  "best_params": {
+    "learning_rate": 0.05,
+    "max_iter": 150,
+    "max_leaf_nodes": 15
+  },
+  "split": "GroupShuffleSplit by patient_nbr (80/20), seed 42",
+  "threshold_calibrated_prob": 0.15169569202566452,
+  "test_prevalence": 0.11190788809211191,
+  "final_model_row": "HistGradientBoosting (tuned, calibrated, thr 0.15)",
+  "test": [
+    {
+      "model": "Rule: 2+ prior inpatient stays",
+      "accuracy": 0.8088,
+      "precision": 0.2145,
+      "recall": 0.2662,
+      "f1": 0.2376,
+      "roc_auc": 0.6022,
+      "pr_auc": 0.1724
+    },
+    {
+      "model": "Logistic Regression (baseline)",
+      "accuracy": 0.6692,
+      "precision": 0.1826,
+      "recall": 0.5627,
+      "f1": 0.2757,
+      "roc_auc": 0.6652,
+      "pr_auc": 0.2181
+    },
+    {
+      "model": "Logistic Regression (tuned)",
+      "accuracy": 0.6699,
+      "precision": 0.1824,
+      "recall": 0.56,
+      "f1": 0.2752,
+      "roc_auc": 0.6655,
+      "pr_auc": 0.217
+    },
+    {
+      "model": "HistGradientBoosting (baseline)",
+      "accuracy": 0.6477,
+      "precision": 0.1765,
+      "recall": 0.5857,
+      "f1": 0.2712,
+      "roc_auc": 0.6685,
+      "pr_auc": 0.2259
+    },
+    {
+      "model": "HistGradientBoosting (tuned, thr 0.5)",
+      "accuracy": 0.6508,
+      "precision": 0.1776,
+      "recall": 0.5839,
+      "f1": 0.2723,
+      "roc_auc": 0.6676,
+      "pr_auc": 0.2247
+    },
+    {
+      "model": "HistGradientBoosting (tuned, calibrated, thr 0.15)",
+      "accuracy": 0.7221,
+      "precision": 0.1943,
+      "recall": 0.4711,
+      "f1": 0.2751,
+      "roc_auc": 0.6674,
+      "pr_auc": 0.2179
+    }
+  ],
+  "bootstrap_ci_final_model": {
+    "roc_auc_ci95": [
+      0.6544773228560439,
+      0.6833829605533169
+    ],
+    "pr_auc_ci95": [
+      0.1969446413089891,
+      0.24206859429537528
+    ],
+    "n_boot": 200
+  },
+  "cv": [
+    {
+      "model": "Logistic Regression (tuned)",
+      "cv_roc_auc_mean": 0.6621,
+      "cv_roc_auc_std": 0.0108,
+      "cv_pr_auc_mean": 0.211,
+      "cv_pr_auc_std": 0.0121
+    },
+    {
+      "model": "HistGradientBoosting (tuned)",
+      "cv_roc_auc_mean": 0.6693,
+      "cv_roc_auc_std": 0.0107,
+      "cv_pr_auc_mean": 0.2218,
+      "cv_pr_auc_std": 0.0122
+    }
+  ],
+  "brier": {
+    "raw_balanced_model": 0.22205975509037992,
+    "calibrated": 0.09477765463128057,
+    "no_skill": 0.09938451267487526
+  },
+  "runtime_seconds": 345.9
+}

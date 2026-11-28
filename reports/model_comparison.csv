@@ -1,0 +1,7 @@
+model,accuracy,precision,recall,f1,roc_auc,pr_auc
+Rule: 2+ prior inpatient stays,0.8088,0.2145,0.2662,0.2376,0.6022,0.1724
+Logistic Regression (baseline),0.6692,0.1826,0.5627,0.2757,0.6652,0.2181
+Logistic Regression (tuned),0.6699,0.1824,0.56,0.2752,0.6655,0.217
+HistGradientBoosting (baseline),0.6477,0.1765,0.5857,0.2712,0.6685,0.2259
+"HistGradientBoosting (tuned, thr 0.5)",0.6508,0.1776,0.5839,0.2723,0.6676,0.2247
+"HistGradientBoosting (tuned, calibrated, thr 0.15)",0.7221,0.1943,0.4711,0.2751,0.6674,0.2179
