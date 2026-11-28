@@ -9,6 +9,14 @@ An end-to-end healthcare analytics project using **101,766 hospital encounters**
 
 > **Important:** This is a retrospective educational analytics project. It is not a clinically validated system, does not provide medical advice, and must not be used to make patient-care decisions.
 
+## Dashboard preview
+
+The Streamlit application opens with three tabs: **Cohort dashboard**, **Risk scorer**, and **Model report**. The cohort dashboard includes age/admission filters, encounter-level KPI cards, readmission charts, diagnosis-group analysis, and a high-utilization summary.
+
+![Hospital Readmission Analytics dashboard preview](images/dashboard-preview.svg)
+
+*Illustrative layout preview only. The live dashboard calculates chart values from the processed dataset; the preview image uses placeholder chart values.*
+
 ## Project objectives
 
 - Measure the historical 30-day hospital readmission rate.
