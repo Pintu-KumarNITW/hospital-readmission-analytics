@@ -17,6 +17,22 @@ The Streamlit application opens with three tabs: **Cohort dashboard**, **Risk sc
 
 *Illustrative layout preview only. The live dashboard calculates chart values from the processed dataset; the preview image uses placeholder chart values.*
 
+### Risk scorer
+
+Enter encounter details such as age band, admission type/source, discharge destination, length of stay, diagnoses, medications, prior-year visits, lab/procedure counts, insulin and A1C information. Click **Estimate risk** to display the estimated 30-day return probability, its difference from the dataset average, and a triage flag.
+
+![Risk scorer interface preview](images/risk-scorer-preview.svg)
+
+*Illustrative interface preview. The live result is calculated by the saved model after the project data and model bundle have been prepared.*
+
+### Model report
+
+The Model report tab displays held-out test-set model comparisons, grouped five-fold cross-validation scores, subgroup performance/fairness metrics, ROC curves, calibration plots, and feature importance.
+
+![Model report interface preview](images/model-report-preview.svg)
+
+*Illustrative interface preview. Actual tables and plots are loaded from the generated files in the `reports/` and `images/` folders.*
+
 ## Project objectives
 
 - Measure the historical 30-day hospital readmission rate.
